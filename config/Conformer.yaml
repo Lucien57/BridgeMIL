@@ -1,0 +1,19 @@
+model:
+  "name": "Conformer"
+  "emb_size": 40
+  "num_heads": 10
+  "depth": 4
+  "dropout": 0.25
+  "drop_p": 0.25
+  "forward_drop_p": 0.25
+
+train:
+  epochs: 100
+  batch_size: 512
+  lr: 0.0005
+  b1: 0.5
+  b2: 0.999
+  norm: Z_Score
+  seed: 0
+  optimizer: "adam"
+  weight_decay: 0.0001

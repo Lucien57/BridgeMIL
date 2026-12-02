@@ -1,0 +1,16 @@
+model:
+  name: "LCADNet"
+  dropout: 0.25
+  conv1_out: 20
+  conv2_out: 10
+  conv_kernel: [3, 3]
+  pool_kernel: [2, 21]
+
+train:
+  epochs: 100
+  batch_size: 512
+  lr: 0.0005
+  seed: 0
+  norm: Z_Score
+  optimizer: "adam"
+  weight_decay: 0.0001
